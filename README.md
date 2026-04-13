@@ -39,8 +39,10 @@ src/
 
 ## 📋 Roadmap
 
-- [] Versão 1.0
-- [] Modernização e amiguificação da tela de bloqueio.
+- [x] Versão 1.0
+- [x] Versão 1.1.0
+- [x] Modernização e amiguificação da tela de bloqueio.
+- [x] Versão 1.2.0
 - [] Integração com API externa.
 - [] Sistema de IA para detecção.
 - [] Mini dashbord de evolução pessoal.
@@ -51,9 +53,25 @@ src/
 - Funcional
 - Interface basica
 
-### v2.0
+### v1.1.0
 - Interface redesenhada
 - Melhor experiencia
+
+### v1.2.0
+- Interface redesenhada
+- Melhor experiencia
+- Adição de relogio e data
+- Adição de tema dia/noite
+- Adição de mensagem de boas vindas
+- Adição de card de clima
+- Adição de design para notificação
+- Adição de animação de gradiente
+- Adição de sistema de PIN
+
+### v2.0
+- Integração com API externa.
+- Sistema de IA para detecção.
+- Mini dashbord de evolução pessoal.
 
 ## 📑 Licença
 

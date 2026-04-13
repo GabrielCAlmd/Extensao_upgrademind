@@ -1,14 +1,131 @@
-body {
+* {
     margin: 0;
-    color: white;
-    font-family: Arial, Helvetica, sans-serif;
-    background: #464141;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
 }
 
-.container {
+body {
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+}
+
+/* Fundo dinâmico */
+body.day {
+    background: linear-gradient(135deg, #f6b26b, #e6a4b4);
+}
+
+body.night {
+    background: linear-gradient(135deg, #4e54c8, #8f94fb);
+}
+
+/* Layout */
+.app {
+    display: flex;
+    height: 100%;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 80px;
+    height: 100%;
+    padding: 20px;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
-    height: 100vh;
+}
+
+.menu {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.menu button {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.menu .active {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    padding: 10px;
+}
+
+/* Conteúdo */
+.content {
+    flex: 1;
+    padding: 60px;
+    position: relative;
+}
+
+/* Relógio */
+.clock h1 {
+    font-size: 120px;
+    font-weight: bold;
+}
+
+.clock span {
+    letter-spacing: 2px;
+    opacity: 0.7;
+}
+
+/* Glass effect */
+.glass {
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: 20px;
+}
+
+/* Cards */
+.welcome {
+    margin-top: 20px;
+    width: 300px;
+}
+
+.welcome input {
+    margin-top: 10px;
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+}
+
+.card {
+    position: absolute;
+}
+
+.weather {
+    bottom: 40px;
+    right: 40px;
+}
+
+.message {
+    bottom: 40px;
+    left: 200px;
+}
+
+body {
+    background-size: 200% 200%;
+    animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0%
+    }
+
+    50% {
+        background-position: 100%
+    }
+
+    100% {
+        background-position: 0%
+    }
 }

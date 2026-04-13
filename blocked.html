@@ -1,15 +1,48 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 
 <head>
+    <meta charset="UTF-8">
+    <title>UpgradeMind Extension</title>
     <link rel="stylesheet" href="blocked.css">
 </head>
 
 <body>
-    <div class="container">
-        <h1>Página Bloqueada</h1>
-        <p>Esta página contém conteúdo inapropriado.</p>
+    <div class="app">
+
+        <aside class="sidebar glass">
+            <div class="avatar"></div>
+            <div class="menu">
+                <button class="active">🏠</button>
+                <button>👥</button>
+                <button>⚙️</button>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="clock">
+                <span id="date">Monday</span>
+                <h1 id="time">10:45</h1>
+            </div>
+
+            <div class="welcome glass">
+                <h2>Welcome back, Usuário</h2>
+                <input type="text" placeholder="Digite o PIN">
+            </div>
+
+            <div class="card glass weather">
+                <h3>72°</h3>
+                <p>Cloudy • Seattle</p>
+            </div>
+
+            <div class="card glass message">
+                <p>You have 3 new messages</p>
+            </div>
+        </main>
+
     </div>
+
+    <script src="blocked.js"></script>
 </body>
 
 </html>
